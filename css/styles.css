@@ -120,3 +120,350 @@
       footer { flex-wrap: wrap; padding: 22px 5%; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+/* =========================================
+   MAISON SOLENNE — HYBRID LUXURY REDESIGN
+   Design foundation | December 2026
+========================================= */
+
+:root {
+  --paper: #f7f5ef;
+  --ink: #292b25;
+  --muted: #77796e;
+  --line: #e5e1d7;
+  --moss: #596b50;
+  --clay: #b9785d;
+  --white: #fffdf8;
+
+  --warm-cream: #eee9df;
+  --deep-olive: #354334;
+  --soft-sage: #dfe3d8;
+
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'DM Sans', sans-serif;
+}
+
+/* GLOBAL REFINEMENT */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 30px;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--soft-sage);
+  color: var(--deep-olive);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--moss);
+  outline-offset: 4px;
+}
+
+/* ANNOUNCEMENT */
+
+.announcement {
+  min-height: 36px;
+  background: var(--deep-olive);
+  letter-spacing: 1.5px;
+  font-size: 9px;
+}
+
+/* NAVIGATION */
+
+.site-header {
+  height: 82px;
+  background: var(--paper);
+  border-bottom-color: var(--line);
+}
+
+.brand {
+  font-size: 23px;
+  letter-spacing: .5px;
+}
+
+.nav-links {
+  gap: 30px;
+  letter-spacing: .4px;
+}
+
+.nav-links a,
+.bag-button {
+  transition: color .25s ease;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 620px;
+}
+
+.hero-copy {
+  padding-right: 45px;
+}
+
+h1 {
+  max-width: 510px;
+  font-size: clamp(48px, 5.3vw, 76px);
+  line-height: 1.04;
+  letter-spacing: -1.5px;
+}
+
+.eyebrow {
+  letter-spacing: 2.2px;
+  font-size: 9px;
+}
+
+.hero-copy > p:not(.eyebrow) {
+  max-width: 370px;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.hero-photo {
+  min-height: 530px;
+  background-position: center;
+}
+
+.hero-caption {
+  letter-spacing: 1.2px;
+  padding: 15px 19px;
+}
+
+/* BUTTONS */
+
+.solid-link {
+  min-height: 49px;
+  padding: 0 24px;
+  letter-spacing: .8px;
+  font-size: 10px;
+  transition: background .3s ease, transform .3s ease;
+}
+
+.solid-link:hover {
+  background: var(--deep-olive);
+}
+
+/* BRAND PROMISES */
+
+.promise-row {
+  background: var(--warm-cream);
+  border-color: var(--line);
+}
+
+.promise {
+  letter-spacing: .3px;
+  font-size: 10px;
+}
+
+/* PRODUCT COLLECTION */
+
+.shop-section {
+  padding-top: 105px;
+  padding-bottom: 110px;
+}
+
+.section-top {
+  margin-bottom: 38px;
+}
+
+.section-top h2 {
+  font-size: clamp(34px, 4vw, 46px);
+  font-weight: 400;
+  letter-spacing: -.7px;
+}
+
+.section-top p {
+  line-height: 1.8;
+}
+
+.product-grid {
+  column-gap: 22px;
+  row-gap: 38px;
+}
+
+.product-image {
+  background: var(--warm-cream);
+}
+
+.product-image img {
+  transition: transform .7s cubic-bezier(.2,.7,.2,1);
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.045);
+}
+
+.tag {
+  letter-spacing: 1.1px;
+  padding: 8px 11px;
+}
+
+.add-button {
+  width: 42px;
+  height: 42px;
+  transition: background .25s ease, color .25s ease;
+}
+
+.product-meta {
+  padding-top: 15px;
+  font-size: 12px;
+}
+
+.product-name {
+  font-weight: 500;
+}
+
+.product-detail {
+  margin-top: 8px;
+  letter-spacing: .2px;
+  line-height: 1.7;
+}
+
+/* BRAND STORY */
+
+.story {
+  background: var(--soft-sage);
+}
+
+.story-copy {
+  padding: 70px 13%;
+}
+
+.story-copy h2 {
+  font-size: clamp(36px, 4vw, 49px);
+  line-height: 1.13;
+  letter-spacing: -.8px;
+}
+
+.story-copy p:not(.eyebrow) {
+  line-height: 2;
+}
+
+.text-link {
+  padding-bottom: 6px;
+  border-bottom-color: var(--moss);
+  transition: color .25s ease;
+}
+
+.text-link:hover {
+  color: var(--moss);
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.newsletter h2 {
+  font-size: 34px;
+  font-weight: 400;
+}
+
+.signup {
+  border-bottom-color: var(--moss);
+}
+
+.signup input {
+  font-size: 12px;
+}
+
+.signup button {
+  letter-spacing: .8px;
+}
+
+.signup button:hover {
+  color: var(--moss);
+}
+
+/* SHOPPING BAG */
+
+.cart-panel {
+  box-shadow: -15px 0 50px #25272212;
+}
+
+.cart-head h2 {
+  font-size: 30px;
+}
+
+.checkout {
+  background: var(--deep-olive);
+  letter-spacing: 1px;
+  transition: background .25s ease;
+}
+
+.checkout:not(:disabled):hover {
+  background: var(--moss);
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid var(--line);
+  padding-top: 34px;
+  padding-bottom: 34px;
+}
+
+/* RESPONSIVE REFINEMENTS */
+
+@media (max-width: 760px) {
+  .site-header {
+    height: 68px;
+  }
+
+  .hero {
+    min-height: 0;
+  }
+
+  .hero-copy {
+    padding-top: 55px;
+    padding-bottom: 38px;
+  }
+
+  h1 {
+    font-size: clamp(45px, 11vw, 62px);
+    letter-spacing: -1px;
+  }
+
+  .hero-photo {
+    min-height: 410px;
+  }
+
+  .shop-section {
+    padding-top: 70px;
+    padding-bottom: 75px;
+  }
+
+  .product-grid {
+    gap: 28px 13px;
+  }
+
+  .story-copy {
+    padding: 50px 7%;
+  }
+
+  .newsletter {
+    padding: 55px 7%;
+  }
+
+  .newsletter h2 {
+    font-size: 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
