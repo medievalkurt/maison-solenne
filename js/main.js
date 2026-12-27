@@ -1,4 +1,4 @@
-    const products = [
+﻿    const products = [
       { id: 'cleanser', name: 'Cloudmilk Cleanser', category: 'Cleanse', detail: 'Oat + calendula · 150 ml', price: 28, tag: 'Bestseller', image: 'photo-1556229010-6c3f2c9ca5f8' },
       { id: 'serum', name: 'First Light Serum', category: 'Treat', detail: 'Vitamin C + kakadu plum · 30 ml', price: 42, tag: 'New', image: 'photo-1608248543803-ba4f8c70ae0b' },
       { id: 'cream', name: 'Soft Focus Cream', category: 'Moisturize', detail: 'Ceramides + squalane · 50 ml', price: 36, tag: '', image: 'photo-1601049541289-9b1b7bbbfe19' },
@@ -97,3 +97,4 @@
 
     renderProducts();
     renderCart();
+
