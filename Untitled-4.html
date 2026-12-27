@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Send a booking request for an East African holiday.">
+  <title>Booking enquiry | Acacia Trails</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="packages.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="container section narrow">
+    <p class="eyebrow">Start planning</p>
+    <h1>Booking enquiry</h1>
+    <p>This form simulates an enquiry only. It does not collect payment or confirm a reservation.</p>
+    <div id="booking-summary" class="notice"></div>
+    <form id="booking-form" class="form-card" novalidate>
+      <label>Full name <input name="name" autocomplete="name" required></label>
+      <label>Email address <input name="email" type="email" autocomplete="email" required></label>
+      <label>Kenyan phone number
+        <input name="phone" type="tel" autocomplete="tel" placeholder="07XX, 01XX or +254…" required>
+      </label>
+      <label>Preferred travel date <input name="travelDate" type="date" required></label>
+      <div class="form-row">
+        <label>Adults <input name="adults" type="number" min="1" value="2" required></label>
+        <label>Children <input name="children" type="number" min="0" value="0" required></label>
+      </div>
+      <label>Traveller category
+        <select name="residency" required>
+          <option value="">Choose one</option><option>Resident</option><option>Non-resident</option>
+        </select>
+      </label>
+      <label>Preferred payment method
+        <select name="payment" required>
+          <option value="">Choose one</option><option>M-Pesa</option><option>Card</option><option>Bank transfer</option>
+        </select>
+      </label>
+      <button class="button" type="submit">Send booking enquiry</button>
+      <p class="form-hint">No payment is processed on this demo website.</p>
+      <div id="booking-message" role="status" aria-live="polite"></div>
+    </form>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse East African holiday packages.">
+  <title>Packages | Acacia Trails</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="packages.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="container section">
+    <p class="eyebrow">Explore East Africa</p>
+    <h1>Holiday packages</h1>
+    <p>Sample prices are shown in Kenyan shillings per person. Contact us for a tailored quote.</p>
+
+    <form id="package-filters" class="filter-panel">
+      <label>Country
+        <select name="country">
+          <option value="">All countries</option><option>Kenya</option><option>Tanzania</option>
+          <option>Uganda</option><option>Rwanda</option>
+        </select>
+      </label>
+      <label>Type
+        <select name="type">
+          <option value="">All experiences</option><option value="safari">Safari</option>
+          <option value="beach">Beach</option><option value="mountain">Mountain</option>
+          <option value="culture">Culture</option><option value="gorilla trekking">Gorilla trekking</option>
+        </select>
+      </label>
+      <label>Maximum duration
+        <select name="duration">
+          <option value="">Any duration</option><option value="4">4 days</option>
+          <option value="7">7 days</option><option value="10">10 days</option>
+          <option value="14">14 days</option>
+        </select>
+      </label>
+      <label>Maximum budget
+        <select name="budget">
+          <option value="">Any budget</option><option value="50000">KES 50,000</option>
+          <option value="100000">KES 100,000</option><option value="200000">KES 200,000</option>
+          <option value="350000">KES 350,000</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select name="sort">
+          <option value="recommended">Recommended</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+        </select>
+      </label>
+      <label class="filter-search">Search
+        <input type="search" name="q" placeholder="Destination or keyword">
+      </label>
+      <button class="button button-secondary" type="reset">Clear filters</button>
+    </form>
+    <p id="results-count" class="results-count" aria-live="polite"></p>
+    <div id="package-results" class="card-grid"></div>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
