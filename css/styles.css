@@ -467,3 +467,258 @@ footer {
   }
 }
 
+
+/* ==========================================
+   STAGE 3 — EDITORIAL LUXURY
+========================================== */
+
+:root {
+  --paper: #F5F2E9;
+  --white: #FFFCF5;
+  --ink: #292C24;
+  --deep-olive: #303F31;
+  --moss: #52664D;
+  --warm-cream: #EDE7D9;
+  --soft-sage: #DCE1D4;
+  --clay: #AA795E;
+  --muted: #77786C;
+  --line: #DEDACF;
+}
+
+/* EDITORIAL HERO */
+
+.editorial-hero {
+  min-height: 690px;
+  grid-template-columns: 46% 54%;
+  padding: 0 7%;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+.editorial-hero .hero-copy {
+  padding: 75px 35px 75px 0;
+}
+
+.editorial-hero .eyebrow {
+  margin-bottom: 30px;
+  color: var(--moss);
+  letter-spacing: 2.5px;
+}
+
+.editorial-hero h1 {
+  max-width: 520px;
+  font-size: clamp(55px, 6.1vw, 86px);
+  line-height: 1.02;
+  letter-spacing: -2px;
+  font-weight: 400;
+}
+
+.editorial-hero h1 em {
+  color: var(--moss);
+  font-weight: 400;
+}
+
+.editorial-hero .hero-copy > p:not(.eyebrow) {
+  max-width: 370px;
+  margin: 27px 0 32px;
+  font-size: 13px;
+  line-height: 2;
+  color: var(--muted);
+}
+
+/* HERO ACTIONS */
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 23px;
+}
+
+.editorial-hero .solid-link {
+  background: var(--deep-olive);
+  min-height: 52px;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.editorial-hero .solid-link:hover {
+  background: var(--moss);
+}
+
+.editorial-link {
+  font-family: var(--serif);
+  font-size: 12px;
+  border-bottom: 1px solid var(--clay);
+  padding-bottom: 5px;
+}
+
+/* HERO SIGNATURE */
+
+.hero-signature {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 65px;
+  color: var(--muted);
+  font-size: 8px;
+  letter-spacing: 1.1px;
+}
+
+/* HERO IMAGE */
+
+.hero-visual {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 32px 0;
+}
+
+.editorial-hero .hero-photo {
+  width: 100%;
+  min-height: 550px;
+  margin: 0;
+  background-color: var(--warm-cream);
+  background-position: center;
+  background-size: cover;
+}
+
+.editorial-hero .hero-caption {
+  font-size: 8px;
+  letter-spacing: 1.3px;
+}
+
+.hero-visual-note {
+  align-self: flex-end;
+  padding-top: 13px;
+  color: var(--muted);
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+
+/* NAVIGATION REFINEMENT */
+
+.site-header {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header .brand {
+  font-size: 24px;
+  letter-spacing: .7px;
+}
+
+.site-header .nav-links a {
+  font-size: 10px;
+  letter-spacing: .7px;
+  transition: color .3s ease;
+}
+
+.site-header .nav-links a:hover {
+  color: var(--clay);
+}
+
+/* COLLECTION REFINEMENT */
+
+.shop-section {
+  background: var(--white);
+}
+
+.section-top h2 {
+  font-weight: 400;
+}
+
+.product-image {
+  background: var(--warm-cream);
+}
+
+.product-image img {
+  transition: transform .8s cubic-bezier(.2,.7,.2,1);
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.055);
+}
+
+.product-name {
+  letter-spacing: .2px;
+}
+
+.add-button {
+  background: var(--white);
+}
+
+/* STORY REFINEMENT */
+
+.story {
+  background: var(--soft-sage);
+}
+
+.story-copy h2 {
+  color: var(--deep-olive);
+}
+
+.story-copy .eyebrow {
+  color: var(--moss);
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+  background: var(--paper);
+}
+
+/* MOBILE EDITORIAL LAYOUT */
+
+@media (max-width: 760px) {
+  .editorial-hero {
+    grid-template-columns: 1fr;
+    padding: 0 5%;
+  }
+
+  .editorial-hero .hero-copy {
+    padding: 60px 0 35px;
+  }
+
+  .editorial-hero h1 {
+    font-size: clamp(53px, 12vw, 72px);
+    letter-spacing: -1.5px;
+  }
+
+  .editorial-hero .hero-copy > p:not(.eyebrow) {
+    margin: 22px 0 26px;
+  }
+
+  .hero-actions {
+    gap: 17px;
+  }
+
+  .hero-signature {
+    margin-top: 38px;
+    gap: 12px;
+  }
+
+  .hero-visual {
+    padding: 0 0 28px;
+  }
+
+  .editorial-hero .hero-photo {
+    min-height: 430px;
+  }
+
+  .hero-visual-note {
+    font-size: 7px;
+  }
+}
+
+@media (max-width: 380px) {
+  .editorial-hero h1 {
+    font-size: 48px;
+  }
+
+  .editorial-hero .solid-link {
+    padding: 0 15px;
+    gap: 12px;
+  }
+}
+
