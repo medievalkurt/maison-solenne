@@ -5,6 +5,7 @@
       { id: 'oil', name: 'Evening Ritual Oil', category: 'Moisturize', detail: 'Rosehip + evening primrose · 30 ml', price: 39, tag: '', image: 'photo-1608571423902-eed4a5ad8108' }
     ];
     const bag = new Map();
+try { JSON.parse(localStorage.getItem('bag') || '[]').forEach(([id, q]) => { if (products.some(p => p.id === id) && Number.isInteger(q) && q > 0) bag.set(id, q); }); } catch {}
     const money = amount => `$${amount.toFixed(2)}`;
     const imageUrl = (id, width = 720) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=80`;
     const productGrid = document.querySelector('#product-grid');
@@ -37,6 +38,7 @@
 
     function renderCart() {
       const entries = [...bag.entries()];
+try { localStorage.setItem('bag', JSON.stringify(entries)); } catch {}
       const count = entries.reduce((sum, [, quantity]) => sum + quantity, 0);
       const total = entries.reduce((sum, [id, quantity]) => sum + products.find(product => product.id === id).price * quantity, 0);
       bagCount.textContent = count;
