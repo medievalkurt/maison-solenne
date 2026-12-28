@@ -31,3 +31,14 @@
 .faq details { border-bottom: 1px solid #cfcabe; }
 .faq summary { padding: 18px 0; cursor: pointer; font-size: 16px; }
 .faq p { margin: 0 0 18px; font-size: 14px; line-height: 1.7; }
+.faq { max-width: none; padding: 88px max(6.1%, calc((100% - 760px) / 2)); background: #e8e3d8; }
+.faq h2 { margin-bottom: 36px; font-size: clamp(42px, 6vw, 64px); }
+.faq details { border-bottom: 1px solid rgb(53 67 52 / .25); }
+.faq details:first-of-type { border-top: 1px solid rgb(53 67 52 / .25); }
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 24px 0; list-style: none; color: #25231f; font: 500 21px/1.35 var(--serif); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; width: 34px; height: 34px; border: 1px solid #354334; border-radius: 50%; color: #354334; font: 300 24px/31px system-ui, sans-serif; text-align: center; transition: transform .25s, background-color .25s, color .25s; }
+.faq details[open] summary::after { transform: rotate(45deg); background: #354334; color: #fff; }
+.faq p { max-width: 52ch; margin: 0; padding: 0 54px 26px 0; color: #4f5147; font-size: 15px; }
+@media (max-width: 760px) { .faq { padding: 64px 6%; } .faq summary { font-size: 19px; } }
+@media (prefers-reduced-motion: reduce) { .faq summary::after { transition: none; } }
