@@ -42,3 +42,11 @@
 .faq p { max-width: 52ch; margin: 0; padding: 0 54px 26px 0; color: #4f5147; font-size: 15px; }
 @media (max-width: 760px) { .faq { padding: 64px 6%; } .faq summary { font-size: 19px; } }
 @media (prefers-reduced-motion: reduce) { .faq summary::after { transition: none; } }
+.journal { max-width: 720px; margin: 0 auto; padding: 72px 6% 96px; }
+.journal h1 { margin: 0; font: 500 clamp(52px, 10vw, 88px)/1.05 var(--serif); }
+.journal-intro { margin: 16px 0 32px; font-size: 17px; }
+.journal-index { display: flex; flex-direction: column; border-top: 1px solid #cfcabe; }
+.journal-index a { padding: 16px 0; border-bottom: 1px solid #cfcabe; font: 500 19px var(--serif); }
+.journal article { padding-top: 64px; }
+.journal h2 { margin: 0 0 18px; font: 500 clamp(28px, 5vw, 38px)/1.2 var(--serif); }
+.journal article p { font-size: 16px; line-height: 1.8; }
