@@ -104,3 +104,7 @@ try { localStorage.setItem('bag', JSON.stringify(entries)); } catch {}
     renderProducts();
     renderCart();
 
+    document.querySelector('.ritual').addEventListener('click', event => {
+      const step = event.target.closest('[data-ritual]');
+      if (step) document.querySelector(`[data-filter="${step.dataset.ritual}"]`).click();
+    });

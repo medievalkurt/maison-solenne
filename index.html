@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/mobile-nav.css">
+<link rel="stylesheet" href="css/redesign.css">
 </head>
 <body>
   <div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER $65</div>
@@ -26,32 +27,25 @@
     </div>
   </header>
   <main id="top">
-    <section class="hero editorial-hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">A gentler kind of skincare</p>
-        <h1 id="hero-title">Good skin.<br>In your own time.</h1>
-        <p>Considered essentials, made with skin-loving botanicals and a little more room to breathe.</p>
-        <div class="hero-actions">
-          <a class="solid-link" href="#shop">Find your ritual <span aria-hidden="true">&#8594;</span></a>
-          <a class="editorial-link" href="#story">Our approach</a>
-        </div>
-        <div class="hero-signature" aria-label="Product attributes">
-          <span>BOTANICALS</span>
-          <span>SMALL BATCHES</span>
-          <span>DAILY CARE</span>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <div class="hero-photo" role="img" aria-label="A sunlit arrangement of skincare essentials">
-          <span class="hero-caption">THE DAILY RITUAL, REIMAGINED</span>
-        </div>
-        <span class="hero-visual-note">CONSIDERED ESSENTIALS · 2026</span>
+    <section class="cover" aria-labelledby="hero-title">
+      <div class="cover-copy">
+        <h1 id="hero-title">Good skin, in your own time.</h1>
+        <p>Four considered essentials for a slower daily ritual.</p>
+        <a class="cover-button" href="#ritual">Shop the ritual</a>
       </div>
     </section>
     <section class="promise-row" aria-label="Our commitments">
       <div class="promise"><span aria-hidden="true">✳</span> Thoughtfully sourced</div>
       <div class="promise"><span aria-hidden="true">○</span> Kind to sensitive skin</div>
       <div class="promise"><span aria-hidden="true">↗</span> Made in small batches</div>
+    </section>
+    <section class="ritual" id="ritual" aria-labelledby="ritual-title">
+      <h2 id="ritual-title">Your ritual in three steps</h2>
+      <ol>
+        <li class="step step-cleanse"><a href="#shop" data-ritual="Cleanse"><span class="step-number">1</span><h3>Cleanse</h3><p>Cloudmilk Cleanser, with oat and calendula.</p></a></li>
+        <li class="step step-treat"><a href="#shop" data-ritual="Treat"><span class="step-number">2</span><h3>Treat</h3><p>First Light Serum, with vitamin C and kakadu plum.</p></a></li>
+        <li class="step step-moisturize"><a href="#shop" data-ritual="Moisturize"><span class="step-number">3</span><h3>Moisturize</h3><p>Soft Focus Cream, or Evening Ritual Oil.</p></a></li>
+      </ol>
     </section>
     <section class="shop-section" id="shop" aria-labelledby="shop-title">
       <div class="section-top">
