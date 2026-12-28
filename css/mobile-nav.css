@@ -1,0 +1,6 @@
+@media (max-width: 760px) {
+  .site-header { height: auto; min-height: 68px; row-gap: 4px; padding-top: 14px; padding-bottom: 10px; }
+  .site-header > .nav-links { display: flex; grid-column: 1 / -1; grid-row: 2; justify-content: center; }
+  .header-actions .nav-links { display: flex; }
+  .site-header .nav-links a { padding: 8px 0; font-size: 12px; }
+}

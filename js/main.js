@@ -53,7 +53,10 @@
       cartPanel.classList.toggle('open', open);
       overlay.classList.toggle('open', open);
       cartPanel.setAttribute('aria-hidden', String(!open));
+      cartPanel.inert = !open;
+      document.querySelectorAll('.announcement, .site-header, main, footer').forEach(el => { el.inert = open; });
       document.body.style.overflow = open ? 'hidden' : '';
+      document.querySelector(open ? '.close-cart' : '.bag-button').focus({ preventScroll: true });
     }
 
     document.querySelector('.filters').addEventListener('click', event => {
@@ -84,9 +87,10 @@
       if (!button) return;
       bag.delete(button.dataset.remove);
       renderCart();
+      document.querySelector('.close-cart').focus();
     });
     document.addEventListener('keydown', event => {
-      if (event.key === 'Escape') setCartOpen(false);
+      if (event.key === 'Escape' && cartPanel.classList.contains('open')) setCartOpen(false);
     });
     document.querySelector('#checkout').addEventListener('click', () => showToast('Checkout is ready to connect to your store platform.'));
     document.querySelector('#signup-form').addEventListener('submit', event => {
