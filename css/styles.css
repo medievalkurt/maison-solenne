@@ -722,3 +722,10 @@ footer {
   }
 }
 
+
+/* Readability */
+:root { --muted: #63655a; }
+.hero-copy > p:not(.eyebrow), .editorial-hero .hero-copy > p:not(.eyebrow) { font-size: 15px; }
+.section-top p, .story-copy p:not(.eyebrow), .newsletter p { font-size: 14px; }
+.product-meta { font-size: 14px; }
+.product-detail, .filter, .promise { font-size: 12px; }
