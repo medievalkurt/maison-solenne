@@ -1,12 +1,12 @@
 ﻿    const products = [
-      { id: 'cleanser', name: 'Cloudmilk Cleanser', category: 'Cleanse', detail: 'Oat + calendula · 150 ml', price: 28, tag: 'Bestseller', image: 'photo-1556229010-6c3f2c9ca5f8' },
-      { id: 'serum', name: 'First Light Serum', category: 'Treat', detail: 'Vitamin C + kakadu plum · 30 ml', price: 42, tag: 'New', image: 'photo-1608248543803-ba4f8c70ae0b' },
-      { id: 'cream', name: 'Soft Focus Cream', category: 'Moisturize', detail: 'Ceramides + squalane · 50 ml', price: 36, tag: '', image: 'photo-1601049541289-9b1b7bbbfe19' },
-      { id: 'oil', name: 'Evening Ritual Oil', category: 'Moisturize', detail: 'Rosehip + evening primrose · 30 ml', price: 39, tag: '', image: 'photo-1608571423902-eed4a5ad8108' }
+      { id: 'cleanser', name: 'Cloudmilk Cleanser', category: 'Cleanse', detail: 'Oat + calendula · 150 ml', price: 1800, tag: 'Bestseller', image: 'photo-1556229010-6c3f2c9ca5f8' },
+      { id: 'serum', name: 'First Light Serum', category: 'Treat', detail: 'Daily serum · 30 ml', price: 2800, tag: 'New', image: 'photo-1608248543803-ba4f8c70ae0b' },
+      { id: 'cream', name: 'Soft Focus Cream', category: 'Moisturize', detail: 'Ceramides + squalane · 50 ml', price: 2500, tag: '', image: 'photo-1601049541289-9b1b7bbbfe19' },
+      { id: 'oil', name: 'Evening Ritual Oil', category: 'Moisturize', detail: 'Rosehip + evening primrose · 30 ml', price: 3200, tag: '', image: 'photo-1608571423902-eed4a5ad8108' }
     ];
     const bag = new Map();
 try { JSON.parse(localStorage.getItem('bag') || '[]').forEach(([id, q]) => { if (products.some(p => p.id === id) && Number.isInteger(q) && q > 0) bag.set(id, q); }); } catch {}
-    const money = amount => `$${amount.toFixed(2)}`;
+    const money = amount => `KSh ${amount.toLocaleString('en-KE')}`;
     const imageUrl = (id, width = 720) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=80`;
     const productGrid = document.querySelector('#product-grid');
     const bagCount = document.querySelector('#bag-count');
@@ -21,8 +21,7 @@ try { JSON.parse(localStorage.getItem('bag') || '[]').forEach(([id, q]) => { if 
         <article class="product-card">
           <div class="product-image">
             <img src="${imageUrl(product.image)}" alt="${product.name}" loading="lazy">
-            ${product.tag ? `<span class="tag">${product.tag}</span>` : ''}
-            <button class="add-button" type="button" data-add="${product.id}" aria-label="Add ${product.name} to bag">+</button>
+            <span class="tag">Coming soon</span>
           </div>
           <div class="product-meta"><span class="product-name">${product.name}</span><span class="product-price">${money(product.price)}</span></div>
           <div class="product-detail">${product.detail}</div>
@@ -97,7 +96,7 @@ try { localStorage.setItem('bag', JSON.stringify(entries)); } catch {}
     document.querySelector('#checkout').addEventListener('click', () => showToast('Checkout is ready to connect to your store platform.'));
     document.querySelector('#signup-form').addEventListener('submit', event => {
       event.preventDefault();
-      document.querySelector('#signup-status').textContent = 'You’re on the list. Look out for a note from us soon.';
+      document.querySelector('#signup-status').textContent = 'Signups aren’t open yet, so your email wasn’t saved.';
       event.currentTarget.reset();
     });
 

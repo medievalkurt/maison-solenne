@@ -25,3 +25,4 @@
   .ritual ol { grid-template-columns: 1fr; }
   .step a { min-height: 280px; }
 }
+.bag-button[hidden] { display: none; }
