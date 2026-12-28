@@ -26,3 +26,8 @@
   .step a { min-height: 280px; }
 }
 .bag-button[hidden] { display: none; }
+.faq { max-width: 760px; margin: 0 auto; padding: 80px 5%; }
+.faq h2 { margin: 0 0 24px; font: 500 clamp(32px, 4vw, 46px) var(--serif); }
+.faq details { border-bottom: 1px solid #cfcabe; }
+.faq summary { padding: 18px 0; cursor: pointer; font-size: 16px; }
+.faq p { margin: 0 0 18px; font-size: 14px; line-height: 1.7; }
